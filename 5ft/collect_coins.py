@@ -33,5 +33,5 @@ def collect_coins(coins: list[int], edges: list[list[int]]) -> int:
     m = sum(alive)
     return 2 * (m - 1) if m > 0 else 0
 
-print(collect_coins([1, 0, 0, 0, 0, 1], [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]]))  # 2
-print(collect_coins([0, 0, 0, 1, 1, 0, 0, 1], [[0, 1], [0, 2], [1, 3], [1, 4], [2, 5], [5, 6], [5, 7]]))  # 2
+print(collect_coins([1, 0, 0, 0, 0, 1], [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]]))
+print(collect_coins([0, 0, 0, 1, 1, 0, 0, 1], [[0, 1], [0, 2], [1, 3], [1, 4], [2, 5], [5, 6], [5, 7]])) 
